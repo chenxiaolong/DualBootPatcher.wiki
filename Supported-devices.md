@@ -1,0 +1,1 @@
+This is a holder page, this can be explain some things about the DualBootPatcher in app.
