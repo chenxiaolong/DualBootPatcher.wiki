@@ -1,5 +1,5 @@
 Introduction
-------------
+============
 
 The base ROM installation code is handled in [mbtool/installer.cpp](https://github.com/chenxiaolong/DualBootPatcher/blob/master/mbtool/installer.cpp). The `mb::Installer` class handles the chroot creation, filesystem mounting, `update-binary` execution, and logging. Subclasses of `mb::Installer` supply the input (target device, target ROM ID, input zip file, etc.) and a method of output (eg. write to TWRP's file descriptor using `ui_print` commands or simply dumping to stdout). Subclasses are able to hook into each of the stages described below.
 
@@ -144,3 +144,38 @@ The installer goes through several stages as described below:
    This stage is always called regardless if the installation succeeds or fails. If the installation fails, the backup copy of the boot partition will be restored. If a temporary system image was created, it will be removed. All mount points in the chroot will be unmounted and the directory will be deleted (unless a filesystem could not be unmounted).
 
    Subclasses can implement `mb::Installer::on_cleanup()` to hook into this stage.
+
+
+Debugging installation issues
+=============================
+
+Unfortunately, installation issues will inevitably occur. mbtool provides a few methods to make debugging issues easier.
+
+Manual installation from recovery through adb
+---------------------------------------------
+
+If the device's recovery does not log stdout/stderr when flashing zips, it is possible to run mbtool manually through adb. First, reboot to recovery, and then run the following commands:
+
+    adb push /path/to/mbtool_recovery /tmp/updater
+    adb shell chmod 755 /tmp/updater
+    adb shell /tmp/updater 3 1 /sdcard/example_rom_data-slot-blah.zip
+
+Gaining access to a shell inside the chroot
+-------------------------------------------
+
+In `mbtool/installer.cpp`, change the following defines to `1`:
+
+    #define DEBUG_PRE_SHELL 1
+    #define DEBUG_POST_SHELL 1
+
+When running the installation manually via the command line as shown above, a shell will be launched from inside the chroot immediately before and after the installation. Exiting the shell causes the installation to proceed.
+
+Running the installer through a wrapper
+---------------------------------------
+
+mbtool also allows the installer to be run under a wrapper program, such as strace or valgrind. To do so, set `DEBUG_USE_UPDATER_WRAPPER` to `1` in `mbtool/installer.cpp` and set the path and arguments accordingly.
+
+    // Use a wrapper around the updater
+    #define DEBUG_USE_UPDATER_WRAPPER 1
+    #define DEBUG_UPDATER_WRAPPER_PATH "/tmp/strace_static"
+    //#define DEBUG_UPDATER_WRAPPER_ARGS "-f" // Comma-separated strings
