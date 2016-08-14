@@ -7,3 +7,4 @@ Device Name - Identification - Code Name / or Code Names
 * Huawei Nexus 6P - angler - angler
 * ASUS Nexus 7 (2012 Wifi) - grouper - grouper
 * ASUS Nexus 7 (2013 Wifi) - flo - flo
+* Android One - `sprout4` - `sprout8`
