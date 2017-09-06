@@ -28,10 +28,10 @@ It patches...
 ## Index:
 * [How to use DualBootPatcher?](https://github.com/chenxiaolong/DualBootPatcher/wiki/How-to-use-DualBootPatcher%3F)
 * [Building DualBootPatcher from source](https://github.com/chenxiaolong/DualBootPatcher/wiki/Building-DualBootPatcher-from-source)
-* Building DualBootPatcher using docker images
-* Building DualBootPatcher using TravisCI
-* How to add new Devices to DualBootPatcher?
-* How to submit new Devices to official DualBootPatcher support?
+* [Building DualBootPatcher using docker images](https://github.com/chenxiaolong/DualBootPatcher/wiki/Building-DualBootPatcher-using-docker-images)
+* [Building DualBootPatcher using TravisCI](https://github.com/chenxiaolong/DualBootPatcher/wiki/Building-DualBootPatcher-using-TravisCI)
+* [How to add new Devices to DualBootPatcher?](https://github.com/chenxiaolong/DualBootPatcher/wiki/How-to-add-new-Devices-to-DualBootPatcher%3F)
+* [How to submit new Devices to official DualBootPatcher support?](https://github.com/chenxiaolong/DualBootPatcher/wiki/How-to-submit-new-Devices-to-official-DualBootPatcher-support%3F)
 ***
 ## Other Wiki Pages:
 * [Supported Devices](https://github.com/chenxiaolong/DualBootPatcher/wiki/%5BDevices%5D-Supported-Devices)
