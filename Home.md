@@ -36,6 +36,7 @@ It patches...
 ## Other Wiki Pages:
 * [Supported Devices](https://github.com/chenxiaolong/DualBootPatcher/wiki/%5BDevices%5D-Supported-Devices)
 * [[mbtool] ROM installer](https://github.com/chenxiaolong/DualBootPatcher/wiki/%5Bmbtool%5D-ROM-installer)
+* [[Devices] How to support a new device](https://github.com/chenxiaolong/DualBootPatcher/wiki/%5BDevices%5D-How-to-support-a-new-device)
 ***
 ## Credits: 
 
