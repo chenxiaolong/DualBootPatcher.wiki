@@ -17,7 +17,7 @@ It patches...
 * Google Apps packages for AOSP-based ROMs
 * SuperSU so that it can be used in the secondary ROM
 
-Where can i find it?
+**Where can i find it?**
 
 * [Website](https://dbp.noobdev.io/)
 * [XDA Main Thread](http://forum.xda-developers.com/showthread.php?t=2447534)
@@ -26,7 +26,7 @@ Where can i find it?
 
 ***
 ## Index:
-* DualBootPatcher How-to guides
+* [How to use DualBootPatcher?](https://github.com/chenxiaolong/DualBootPatcher/wiki/How-to-use-DualBootPatcher%3F)
 * Building DualBootPatcher from source
 * Building DualBootPatcher using docker images
 * Building DualBootPatcher using TravisCI
