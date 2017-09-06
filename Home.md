@@ -27,7 +27,7 @@ It patches...
 ***
 ## Index:
 * [How to use DualBootPatcher?](https://github.com/chenxiaolong/DualBootPatcher/wiki/How-to-use-DualBootPatcher%3F)
-* Building DualBootPatcher from source
+* [Building DualBootPatcher from source](https://github.com/chenxiaolong/DualBootPatcher/wiki/Building-DualBootPatcher-from-source)
 * Building DualBootPatcher using docker images
 * Building DualBootPatcher using TravisCI
 * How to add new Devices to DualBootPatcher?
