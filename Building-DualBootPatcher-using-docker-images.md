@@ -55,3 +55,5 @@ to download "pull" it enter these commands:
 `cmake .. -DMBP_BUILD_TARGET=desktop -DMBP_PORTABLE=ON && make -j16 && cpack -G TXZ`
 
 `7. You'll find output files in your local "builder" folder like normal build.`
+
+**Note**: If you generated docker images change yshalsager/dualbootpatcher to chenxiaolong/dualbootpatcher in previous commands.
