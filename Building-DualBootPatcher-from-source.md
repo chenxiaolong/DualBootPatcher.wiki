@@ -6,11 +6,11 @@ You'll need **Linux**, whichever distribution you use. but i'm sure building wor
 ### You'll need these packages whatever version you want to build:
 * Android NDK
 
-Currently NDK r15 is required to build, you can get it [here](https://dl.google.com/android/repository/android-ndk-r15-linux-x86_64.zip)
+Currently NDK r15c is required to build, you can get it [here](https://dl.google.com/android/repository/android-ndk-r15c-linux-x86_64.zip)
 
 Download, Extract and rename it to "android-ndk"
 
-`wget https://dl.google.com/android/repository/android-ndk-r15-linux-x86_64.zip && unzip android-ndk-r15-linux-x86_64.zip && mv android-ndk-r15 android-ndk`
+`wget https://dl.google.com/android/repository/android-ndk-r15c-linux-x86_64.zip && unzip android-ndk-r15c-linux-x86_64.zip && mv android-ndk-r15c android-ndk`
 
 And then export android ndk:
 
@@ -220,7 +220,7 @@ Utilities Zip is AROMA based zip which enable you to switch ROMs form twrp or wi
 
 `./utilities/create.sh`
 
-2. You'll find built utilities.zip in DualBootPatcher/build/utilities/DualBootUtilities-9.2.0.zip
+2. You'll find built utilities.zip in DualBootPatcher/build/utilities/DualBootUtilities-9.3.0.zip
 
 # D) Building Linux App:
 
@@ -236,4 +236,4 @@ Utilities Zip is AROMA based zip which enable you to switch ROMs form twrp or wi
 
 `cpack -G ZIP`
 
-3. You'll find built DualBootPatcher-9.2.0-Linux.tar.xz in DualBootPatcher/build/DualBootPatcher-9.2.0-Linux.tar.xz
+3. You'll find built DualBootPatcher-9.3.0-Linux.tar.xz in DualBootPatcher/build/DualBootPatcher-9.3.0-Linux.tar.xz
