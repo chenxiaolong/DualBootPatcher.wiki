@@ -207,7 +207,7 @@ Cloning the source:
 
 `make apk`
 
-3. And you'll find built APK in DualBootPatcher/Android_GUI/build/outputs/apk/Android_GUI-debug.apk
+3. And you'll find built APK in DualBootPatcher/Android_GUI/build/outputs/apk/debug/Android_GUI-debug.apk
 
 # C) Building Utilities Zip:
 
@@ -230,10 +230,6 @@ Utilities Zip is AROMA based zip which enable you to switch ROMs form twrp or wi
 
 `make`
 
-`cpack -G TXZ`
+`cpack`
 
-2. or to pack it to zip file:
-
-`cpack -G ZIP`
-
-3. You'll find built DualBootPatcher-9.3.0-Linux.tar.xz in DualBootPatcher/build/DualBootPatcher-9.3.0-Linux.tar.xz
+2. You'll find built DualBootPatcher-9.3.0-Linux.zip in DualBootPatcher/build/DualBootPatcher-9.3.0-Linux.zip
