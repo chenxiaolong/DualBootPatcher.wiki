@@ -5,7 +5,7 @@ Firstly, make sure you have docker installed, if not [install it](https://docs.d
 From here you should choose a method you'll follow, Building docker images manually or use pre-built docker images.
 
 # A) Building docker images manually:
-@[chenxiaolong](https://github.com/chenxiaolong) sir has made docker image configuration files here
+Mr. @[chenxiaolong](https://github.com/chenxiaolong) has made docker image configuration files here
 
 all you need to do after sync the repo like part 1 is entering the following commands in DualBootPatcher directory:
 
@@ -18,11 +18,11 @@ all you need to do after sync the repo like part 1 is entering the following com
 I have made docker images and uploaded them to [docker hub](https://hub.docker.com/r/yshalsager/dualbootpatcher/)
 to download "pull" it enter these commands:
 
-`docker pull yshalsager/dualbootpatcher:9.3.0-2-base`
+`docker pull yshalsager/dualbootpatcher:9.3.0-4-base`
 
-`docker pull yshalsager/dualbootpatcher:9.3.0-2-android`
+`docker pull yshalsager/dualbootpatcher:9.3.0-4-android`
 
-`docker pull yshalsager/dualbootpatcher:9.3.0-2-linux`
+`docker pull yshalsager/dualbootpatcher:9.3.0-4-linux`
 ***
 # Building DualBootPatcher using docker:
 
@@ -32,7 +32,7 @@ to download "pull" it enter these commands:
 
 2. Then run this to enter android build container
 
-`docker run --rm -it -e USER_ID=$(id -u) -e GROUP_ID=$(id -g) -v "$(pwd):/builder/DualBootPatcher:rw,z" -v "${HOME}/.android:/builder/.android:rw,z" -v "${HOME}/.ccache:/builder/.ccache:rw,z" -v "${HOME}/.gradle:/builder/.gradle:rw,z" yshalsager/dualbootpatcher:9.3.0-2-android bash`
+`docker run --rm -it -e USER_ID=$(id -u) -e GROUP_ID=$(id -g) -v "$(pwd):/builder/DualBootPatcher:rw,z" -v "${HOME}/.android:/builder/.android:rw,z" -v "${HOME}/.ccache:/builder/.ccache:rw,z" -v "${HOME}/.gradle:/builder/.gradle:rw,z" yshalsager/dualbootpatcher:9.3.0-4-android bash`
 
 3. After this you'll continue like normal building:
 
@@ -44,7 +44,7 @@ to download "pull" it enter these commands:
 
 4. Now exit from container and enter linux build one:
 
-`docker run --rm -it -e USER_ID=$(id -u) -e GROUP_ID=$(id -g) -v "$(pwd):/builder/DualBootPatcher:rw,z" -v "${HOME}/.android:/builder/.android:rw,z" -v "${HOME}/.ccache:/builder/.ccache:rw,z" -v "${HOME}/.gradle:/builder/.gradle:rw,z" yshalsager/dualbootpatcher:9.3.0-2-linux bash`
+`docker run --rm -it -e USER_ID=$(id -u) -e GROUP_ID=$(id -g) -v "$(pwd):/builder/DualBootPatcher:rw,z" -v "${HOME}/.android:/builder/.android:rw,z" -v "${HOME}/.ccache:/builder/.ccache:rw,z" -v "${HOME}/.gradle:/builder/.gradle:rw,z" yshalsager/dualbootpatcher:9.3.0-4-linux bash`
 
 5. Build utilities ZIP:
 
