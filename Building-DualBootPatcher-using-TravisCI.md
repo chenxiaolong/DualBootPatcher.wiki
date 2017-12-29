@@ -6,7 +6,6 @@ It's amazing solution if you don't have time/free space to test your code.
 2. Now Fork DualBootPatcher [repository](https://github.com/chenxiaolong/DualBootPatcher) to your account and create .travis.yml file in project root.
 3. Copy [my Travis configuration](https://github.com/yshalsager/DualBootPatcher/blob/travis-docker/.travis.yml)  to your ".travis.yml"
 4. Edit [line 8](https://github.com/yshalsager/DualBootPatcher/blob/travis-docker/.travis.yml#L46) with your Repository and branch you want to build.
-5. Edit deploy lines from 33:44, change "yshalsager" with your GitHub username.
 
 `  - git clone https://github.com/yshalsager/DualBootPatcher -b master ${TRAVIS_BUILD_DIR}/DualBootPatcher/`
 
