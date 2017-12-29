@@ -6,7 +6,7 @@ This wiki was created to explain everything about DualBootPatcher, From A to Z. 
 ## Introduction:
 **What is DualBootPatcher?**
 
-DualBootPatcher is an open-source app that allows multiple ROMs to be installed on a single Android device. It does its best to work with existing code and does not require explicit support from ROMs. There are currently 270+ supported devices and their variations.
+DualBootPatcher is an open-source app that allows multiple ROMs to be installed on a single Android device. It does its best to work with existing code and does not require explicit support from ROMs. There are currently 320+ supported devices and their variations.
 It's originally developed by the amazing developer @[chenxiaolong](https://github.com/chenxiaolong) with help of many [contributors](https://github.com/chenxiaolong/DualBootPatcher/graphs/contributors).
 
 **What does the app do ?:**
@@ -17,7 +17,7 @@ It patches...
 * Google Apps packages for AOSP-based ROMs
 * SuperSU so that it can be used in the secondary ROM
 
-**Where can i find it?**
+**Where can you find it?**
 
 * [Website](https://dbp.noobdev.io/)
 * [XDA Main Thread](http://forum.xda-developers.com/showthread.php?t=2447534)
@@ -44,4 +44,4 @@ App developed by @[chenxiaolong](https://github.com/chenxiaolong)
 
 Wiki Originally created by: @[Caio99BR](https://github.com/Caio99BR)
 
-Updated an edited by: @[yshalsager](https://github.com/yshalsager)
+Updated and edited by: @[yshalsager](https://github.com/yshalsager)
