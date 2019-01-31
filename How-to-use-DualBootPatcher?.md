@@ -3,7 +3,11 @@ This page contains all Guides about How to use DualBootPatcher app:
 ## What's supported in DualBootPatcher?
 > Except Toaster and Alarm clocks pretty much everything is supported.
 
-## How to use the App?
+## Before
+
+Make sure to backup everything!
+
+## How to use the App
 1. Download From [Here](https://dbp.noobdev.io/downloads/), Install and open the app.
 2. Swipe to the right to open the menu. Click "ROMS". Now if this is the first time you use it, it will ask you if you want to set kernel. Do so!
 3. After it has finished go to ROM Settings (primary ROM 3 dot menu) and select Update Ramdisk. It will update it and will ask you to reboot. Press Reboot Now, or Reboot later.
