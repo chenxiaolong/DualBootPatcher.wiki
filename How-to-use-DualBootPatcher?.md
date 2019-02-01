@@ -10,7 +10,7 @@ Make sure to backup everything!
 ## How to use the App
 1. Download From [Here](https://dbp.noobdev.io/downloads/), Install and open the app.
 2. Swipe to the right to open the menu. Click "ROMS". Now if this is the first time you use it, it will ask you if you want to set kernel. Do so!
-3. After it has finished go to ROM Settings (primary ROM 3 dot menu) and select Update Ramdisk. It will update it and will ask you to reboot. Press Reboot Now, or Reboot later.
+3. This step can potentially make your stock rom unbootable so make sure you backed up everything. After it has finished go to ROM Settings (primary ROM 3 dot menu) and select Update Ramdisk. It will update it and will ask you to reboot. Press Reboot Now, or Reboot later.
 4. Now Download any ROM you like and open the app again and open the menu and open Patch Zip File from the menu. Ensure that your Device is set to (yourdevicename) and under Partition configuration select secondary/dataslot (will install 2nd ROM in /system) or data slot.
 5. Click continue and select where to save the patched file.
 6. You should see the file is being put in "Queue". Just click the confirm button to the upper right.
